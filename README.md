@@ -1,6 +1,6 @@
 # 🔐 Cybersecurity Labs – Notes & Write-ups
 
-This repository documents my hands-on journey through cybersecurity labs, primarily from :contentReference[oaicite:0]{index=0}, focusing on building practical skills in penetration testing and security analysis.
+This repository documents my hands-on journey through cybersecurity labs, focusing on building practical skills in penetration testing and security analysis.
 
 Rather than just solving rooms, the goal is to develop and document a **structured methodology**, covering enumeration, exploitation, and post-exploitation techniques in a clear and reproducible way.
 
